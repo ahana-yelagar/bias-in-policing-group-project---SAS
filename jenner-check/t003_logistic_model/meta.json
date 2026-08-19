@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_logistic_model",
+  "source_file": "Project1-Correct.sas",
+  "source_blob_sha": "5dbebced240ab8c41bc34e0c22c956b1090d1faa",
+  "source_commit": "148561c879c38a29bfcc6b0c95d75cc2fd31a162",
+  "notes": "The PROC LOGISTIC bias model (original lines ~140-143): CLASS time_cat weekday time_of_month subject_sex reason_for_stop subject_race / param=reference; MODEL citation_issued(event='TRUE') = age_numeric subject_race time_cat weekday time_of_month subject_sex reason_for_stop subject_race / clparm=both. proc import replaced with an inline DATALINES seed of 28 synthetic rows matching the Stanford Open Policing Project Durham, NC field layout; CLASS/MODEL statements unmodified. With this many class levels against a small synthetic sample the fit reports quasi-complete separation, matching the exact check the original script's own comments describe performing against the real data."
+}

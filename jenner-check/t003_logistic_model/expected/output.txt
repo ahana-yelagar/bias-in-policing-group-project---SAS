@@ -1,0 +1,168 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.POLICE     
+Response Variable          citation_issued 
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        28
+Number of Observations Used        28
+
+               Response Profile                
+ Probability modeled is citation_issued='TRUE' 
+
+Ordered Value  citation_issued  Total Frequency
+-------------  ---------------  ---------------
+            1  FALSE                         14
+            2  TRUE                          14
+
+                                    Class Level Information                                    
+
+                                                          Design Variables
+Class            Value                                                                         
+---------------  ------------------  --------  --------  --------  --------  --------  --------
+time_cat         Afternoon                  1         0         0         0         0          
+                 EarlyMorning               0         1         0         0         0          
+                 Evening                    0         0         1         0         0          
+                 LateNight                  0         0         0         1         0          
+                 Morning                    0         0         0         0         1          
+                 Night                      0         0         0         0         0          
+Weekday          Friday                     1         0         0         0         0         0
+                 Monday                     0         1         0         0         0         0
+                 Saturday                   0         0         1         0         0         0
+                 Sunday                     0         0         0         1         0         0
+                 Thursday                   0         0         0         0         1         0
+                 Tuesday                    0         0         0         0         0         1
+                 Wednesday                  0         0         0         0         0         0
+time_of_month    first3                     1                                                  
+                 last1                      0                                                  
+subject_sex      Female                     1                                                  
+                 Male                       0                                                  
+reason_for_stop  EquipmentViolation         1         0                                        
+                 Other                      0         1                                        
+                 Speeding                   0         0                                        
+subject_race     Black                      1         0                                        
+                 Hispanic                   0         1                                        
+                 White                      0         0                                        
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          76.663
+-2 Log L     38.663
+SC          101.975
+
+                                   Analysis of Maximum Likelihood Estimates                                    
+
+Parameter                                  DF             Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------------  ------------------  --------  -------------------  --------------  ---------------  ----------
+Intercept                                   1  -1335174107886.6436   37332646.1175  1279081614.4233      <.0001
+age_numeric                                 1              -0.0120          0.0460           0.0685      0.7936
+subject_race     Black                      1               3.5261               .           0.0000      1.0000
+subject_race     Hispanic                   1   1335174107883.7124   19587454.1844  4646434466.8249      <.0001
+time_cat         Afternoon                  1               0.0637               .           0.0000      1.0000
+time_cat         EarlyMorning               1               0.1395               .           0.0000      1.0000
+time_cat         Evening                    1               3.4509   29762646.0899           0.0000      1.0000
+time_cat         LateNight                  1               3.5299   34412281.7009           0.0000      1.0000
+time_cat         Morning                    1               3.4981   29762646.0899           0.0000      1.0000
+Weekday          Friday                     1   1335174107880.3745   56051701.1315   567411597.4620      <.0001
+Weekday          Monday                     1   1335174107883.5852   19584795.5194  4647696073.1854      <.0001
+Weekday          Saturday                   1              -0.0917               .           0.0000      1.0000
+Weekday          Sunday                     1   1335174107883.7581   37174048.0202  1290018956.9186      <.0001
+Weekday          Thursday                   1   1335174107880.1558   56051710.6466   567411404.8191      <.0001
+Weekday          Tuesday                    1   1335174107880.1392   54736002.5161   595017378.1121      <.0001
+time_of_month    first3                     1              -0.0580               .           0.0000      1.0000
+subject_sex      Female                     1              -0.0907          0.8058           0.0127      0.9104
+reason_for_stop  EquipmentViolation         1               3.4375   29762646.0899           0.0000      1.0000
+reason_for_stop  Other                      1               3.3990               .           0.0000      1.0000
+
+         Wald Confidence Interval for Parameters         
+
+Parameter          95% Wald CL Lower    95% Wald CL Upper
+---------------  -------------------  -------------------
+Intercept        -1335247278529.0586  -1335100937244.2285
+subject_race                       .                    .
+subject_race      1335135717178.6592   1335212498588.7656
+time_cat                           .                    .
+time_cat                           .                    .
+time_cat              -58333711.4300        58333718.3317
+time_cat              -67446829.7618        67446836.8215
+time_cat              -58333711.3828        58333718.3789
+Weekday           1335064248564.0181   1335283967196.7310
+Weekday           1335135722389.4199   1335212493377.7505
+Weekday                            .                    .
+Weekday           1335101248087.9041   1335246967679.6121
+Weekday           1335064248545.1499   1335283967215.1614
+Weekday           1335066827285.7036   1335281388474.5747
+time_of_month                      .                    .
+subject_sex                  -1.6701               1.4888
+reason_for_stop       -58333711.4434        58333718.3183
+reason_for_stop                    .                    .
+age_numeric                  -0.1021               0.0781
+
+  Profile Likelihood Confidence Interval for Parameters  
+
+Parameter            95% PL CL Lower      95% PL CL Upper
+---------------  -------------------  -------------------
+Intercept        -1335247278529.0586  -1335100937244.2285
+subject_race                       .                    .
+subject_race      1335135717178.6592   1335212498588.7656
+time_cat                           .                    .
+time_cat                           .                    .
+time_cat              -58333711.4300        58333718.3317
+time_cat              -67446829.7618        67446836.8215
+time_cat              -58333711.3828        58333718.3789
+Weekday           1335064248564.0181   1335283967196.7310
+Weekday           1335135722389.4199   1335212493377.7505
+Weekday                            .                    .
+Weekday           1335101248087.9041   1335246967679.6121
+Weekday           1335064248545.1499   1335283967215.1614
+Weekday           1335066827285.7036   1335281388474.5747
+time_of_month                      .                    .
+subject_sex                  -1.6701               1.4888
+reason_for_stop       -58333711.4434        58333718.3183
+reason_for_stop                    .                    .
+age_numeric                  -0.1021               0.0781
+
+                                   Odds Ratio Estimates                                   
+
+                                                                95% Wald Confidence Limits
+Effect                                          Point Estimate                            
+----------------------------------------------  --------------  ------------  ------------
+subject_race Black vs White                             33.991             .             .
+subject_race Hispanic vs White                               .             .             .
+time_cat Afternoon vs Night                              1.066             .             .
+time_cat EarlyMorning vs Night                           1.150             .             .
+time_cat Evening vs Night                               31.528        <0.001             .
+time_cat LateNight vs Night                             34.120        <0.001             .
+time_cat Morning vs Night                               33.052        <0.001             .
+Weekday Friday vs Wednesday                                  .             .             .
+Weekday Monday vs Wednesday                                  .             .             .
+Weekday Saturday vs Wednesday                            0.912             .             .
+Weekday Sunday vs Wednesday                                  .             .             .
+Weekday Thursday vs Wednesday                                .             .             .
+Weekday Tuesday vs Wednesday                                 .             .             .
+time_of_month first3 vs last1                            0.944             .             .
+subject_sex Female vs Male                               0.913         0.188         4.432
+reason_for_stop EquipmentViolation vs Speeding          31.108        <0.001             .
+reason_for_stop Other vs Speeding                       29.935             .             .
+age_numeric                                              0.988         0.903         1.081
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      52.6  Somers' D     0.051
+Percent Discordant      47.4  Gamma         0.051
+Percent Tied             0.0  Tau-a         0.026
+Pairs                    196  c             0.526
+

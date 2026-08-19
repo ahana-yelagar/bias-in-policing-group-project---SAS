@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_crosstabs",
+  "source_file": "Project1-Correct.sas",
+  "source_blob_sha": "5dbebced240ab8c41bc34e0c22c956b1090d1faa",
+  "source_commit": "148561c879c38a29bfcc6b0c95d75cc2fd31a162",
+  "notes": "The six PROC FREQ cross-tabs used for the complete-separation check (original lines ~110-132): reason_for_stop, subject_sex, subject_race, time_of_month, Weekday, and time_cat each crossed with citation_issued. proc import replaced with an inline DATALINES seed of 12 synthetic rows matching the Stanford Open Policing Project Durham, NC field names the TABLES statements reference; TABLES statements and variable names are unmodified."
+}

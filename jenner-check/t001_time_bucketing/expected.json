@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T10:30:00Z",
+  "_captured_run_id": "r_9aa53f0ca1054ddd935dba6a938d3bdd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (12 lines)",
+    "NOTE: Read 12 rows from DATALINES.",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC PRINT completed: 12 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
