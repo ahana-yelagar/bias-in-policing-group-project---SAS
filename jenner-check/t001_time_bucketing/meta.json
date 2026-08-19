@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_time_bucketing",
+  "source_file": "Project1-Correct.sas",
+  "source_blob_sha": "5dbebced240ab8c41bc34e0c22c956b1090d1faa",
+  "source_commit": "148561c879c38a29bfcc6b0c95d75cc2fd31a162",
+  "notes": "Time-of-day/date cleaning and bucketing block (original lines ~16-81): NA time handling, TIME8. conversion, six-way time_cat bucketing, day-of-month split into first3/last1, weekday extraction. proc import from the author's local CSV path was replaced with an inline DATALINES seed matching the Stanford Open Policing Project Durham, NC field layout (date, time, subject_age) the script expects; PROC PRINT added at the end to surface the cleaned columns for the captured snapshot."
+}
